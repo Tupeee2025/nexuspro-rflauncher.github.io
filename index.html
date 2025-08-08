@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusPro Launcher Suite - Complete User Guide</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .header p {
+            margin: 10px 0 0 0;
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .nav {
+            background: #34495e;
+            padding: 0;
+            margin: 0;
+        }
+        .nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .nav li {
+            flex: 1;
+        }
+        .nav a {
+            display: block;
+            padding: 15px 20px;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            transition: background 0.3s;
+            border-right: 1px solid #2c3e50;
+        }
+        .nav a:hover {
+            background: #2c3e50;
+        }
+        .content {
+            padding: 30px;
+        }
+        .section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-radius: 10px;
+            background: #f8f9fa;
+            border-left: 5px solid #3498db;
+        }
+        .section h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .section h3 {
+            color: #34495e;
+            margin-top: 25px;
+        }
+        .feature-box {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid #e74c3c;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .step {
+            background: #ecf0f1;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid #27ae60;
+        }
+        .step h4 {
+            margin: 0 0 10px 0;
+            color: #27ae60;
+        }
+        .warning {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            color: #856404;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        .info {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            color: #0c5460;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        .code {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+            overflow-x: auto;
+        }
+        .file-structure {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+        }
+        .screenshot-placeholder {
+            background: #e9ecef;
+            border: 2px dashed #adb5bd;
+            padding: 40px;
+            text-align: center;
+            margin: 15px 0;
+            border-radius: 8px;
+            color: #6c757d;
+        }
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .nav ul {
+                flex-direction: column;
+            }
+            .nav a {
+                border-right: none;
+                border-bottom: 1px solid #2c3e50;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 NexusPro Launcher Suite</h1>
+            <p>Complete User Guide for All Applications</p>
+        </div>
+        
+        <nav class="nav">
+            <ul>
+                <li><a href="#rflauncher">🎮 RFLauncher</a></li>
+                <li><a href="#iniconverter">🔧 INI Converter</a></li>
+                <li><a href="#filetransfer">📤 File Transfer App</a></li>
+                <li><a href="#fileserver">🖥️ File Transfer Server</a></li>
+            </ul>
+        </nav>
+        
+        <div class="content">
+            <!-- RFLauncher Section -->
+            <div id="rflauncher" class="section">
+                <h2>🎮 RFLauncher - Complete Guide</h2>
+                
+                <h3>📋 Overview</h3>
+                <p>RFLauncher is a comprehensive game launcher designed for RF Online servers. It provides a modern, feature-rich interface for players to connect to game servers with advanced customization options.</p>
+                
+                <div class="feature-box">
+                    <h4>🌟 Key Features</h4>
+                    <ul>
+                        <li><strong>Multi-Server Support:</strong> Connect to multiple game servers</li>
+                        <li><strong>Account Management:</strong> Save and manage multiple game accounts</li>
+                        <li><strong>Auto-Updater:</strong> Automatic launcher and game updates</li>
+                        <li><strong>Image Slider:</strong> Dynamic promotional content display</li>
+                        <li><strong>Music Player:</strong> Background music with volume controls</li>
+                        <li><strong>Secure Credentials:</strong> Encrypted account storage</li>
+                        <li><strong>License Validation:</strong> Secure license management system</li>
+                        <li><strong>Custom Branding:</strong> Configurable logos and themes</li>
+                    </ul>
+                </div>
+                
+                <h3>🚀 Getting Started</h3>
+                
+                <div class="step">
+                    <h4>Step 1: Initial Setup</h4>
+                    <p>1. Extract RFLauncher.exe to your desired location</p>
+                    <p>2. Ensure the following folder structure exists:</p>
+                    <div class="file-structure">
+RFLauncher/
+├── RFLauncher.exe
+├── System/
+│   └── Launcher/
+│       └── NexusPro_Launcher/
+│           ├── NexusPro_Launcher.bin (configuration)
+│           ├── LauncherImages/ (slider images)
+│           ├── LauncherIcon/ (custom icons)
+│           └── NproLic/ (license files)
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <h4>Step 2: Configuration</h4>
+                    <p>The launcher uses an encrypted binary configuration file. To modify settings:</p>
+                    <ol>
+                        <li>Use the NexusProIniConverter to create/modify configuration</li>
+                        <li>Place your custom images in the LauncherImages folder</li>
+                        <li>Configure server settings through the binary config</li>
+                    </ol>
+                </div>
+                
+                <h3>⚙️ Configuration Options</h3>
+                
+                <div class="feature-box">
+                    <h4>🖥️ Server Settings</h4>
+                    <ul>
+                        <li><strong>IP Address:</strong> Game server IP (127.0.0.1 for local)</li>
+                        <li><strong>Port:</strong> Connection port (default: 10001)</li>
+                        <li><strong>Server Names:</strong> Display names for multiple servers</li>
+                        <li><strong>Server Status:</strong> Online/Offline status display</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-box">
+                    <h4>🎨 Visual Customization</h4>
+                    <ul>
+                        <li><strong>Background Image:</strong> Custom launcher background</li>
+                        <li><strong>Logo Configuration:</strong> Custom logos with positioning</li>
+                        <li><strong>Image Slider:</strong> Rotating promotional images</li>
+                        <li><strong>Window Size:</strong> Customizable launcher dimensions</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-box">
+                    <h4>🔊 Audio Settings</h4>
+                    <ul>
+                        <li><strong>Background Music:</strong> MP3 music playback</li>
+                        <li><strong>Sound Effects:</strong> UI interaction sounds</li>
+                        <li><strong>Volume Controls:</strong> Separate volume sliders</li>
+                        <li><strong>Music Directory:</strong> Custom music folder support</li>
+                    </ul>
+                </div>
+                
+                <h3>🔐 Account Management</h3>
+                
+                <div class="step">
+                    <h4>Adding Accounts</h4>
+                    <p>1. Enter username and password in the login fields</p>
+                    <p>2. Check "Remember Credentials" to save the account</p>
+                    <p>3. Click "Start Game" to launch and save credentials</p>
+                    <p>4. Saved accounts appear in the account dropdown</p>
+                </div>
+                
+                <div class="info">
+                    <strong>Security Note:</strong> All credentials are encrypted using AES-256 encryption and stored in NexusPro_Launcher_Credential.dat
+                </div>
+                
+                <h3>🔄 Auto-Updater</h3>
+                
+                <div class="step">
+                    <h4>Setting Up Updates</h4>
+                    <p>1. Configure UpdateUrl in the launcher configuration</p>
+                    <p>2. Place version.txt on your update server</p>
+                    <p>3. The launcher automatically checks for updates on startup</p>
+                    <p>4. Users are prompted to download updates when available</p>
+                </div>
+                
+                <h3>🎯 Usage Instructions</h3>
+                
+                <div class="step">
+                    <h4>Launching the Game</h4>
+                    <p>1. <strong>Select Server:</strong> Choose from available servers (if multiple configured)</p>
+                    <p>2. <strong>Enter Credentials:</strong> Type username/password or select saved account</p>
+                    <p>3. <strong>Adjust Settings:</strong> Configure audio levels using volume sliders</p>
+                    <p>4. <strong>Start Game:</strong> Click the "Start Game" button to launch</p>
+                </div>
+                
+                <div class="warning">
+                    <strong>Important:</strong> Ensure your game client is properly installed and the launcher is placed in the correct directory relative to your game files.
+                </div>
+            </div>
+            
+            <!-- NexusProIniConverter Section -->
+            <div id="iniconverter" class="section">
+                <h2>🔧 NexusProIniConverter - Complete Guide</h2>
+                
+                <h3>📋 Overview</h3>
+                <p>NexusProIniConverter is a security utility that converts plain-text INI configuration files into encrypted binary format for enhanced security and protection against tampering.</p>
+                
+                <div class="feature-box">
+                    <h4>🔒 Security Features</h4>
+                    <ul>
+                        <li><strong>AES-256 Encryption:</strong> Military-grade encryption</li>
+                        <li><strong>Binary Format:</strong> Non-human-readable configuration</li>
+                        <li><strong>License Validation:</strong> Secure license checking</li>
+                        <li><strong>Automatic Backup:</strong> Creates backup of original files</li>
+                        <li><strong>Comprehensive Logging:</strong> Detailed operation logs</li>
+                    </ul>
+                </div>
+                
+                <h3>🚀 Getting Started</h3>
+                
+                <div class="step">
+                    <h4>Step 1: Preparation</h4>
+                    <p>1. Ensure you have a valid license file in the NproLic folder</p>
+                    <p>2. Place NexusPro_Launcher.ini in the same directory as NexusProIniConverter.exe</p>
+                    <p>3. Verify the INI file contains all required configuration sections</p>
+                </div>
+                
+                <div class="step">
+                    <h4>Step 2: Running the Converter</h4>
+                    <p>1. Double-click NexusProIniConverter.exe</p>
+                    <p>2. The application will automatically validate your license</p>
+                    <p>3. If license is valid, conversion begins automatically</p>
+                    <p>4. Wait for "Conversion completed successfully!" message</p>
+                </div>
+                
+                <h3>📁 File Structure</h3>
+                
+                <div class="file-structure">
+NexusProIniConverter/
+├── NexusProIniConverter.exe
+├── NexusPro_Launcher.ini (input file)
+├── NexusPro_Launcher.bin (output file)
+├── NexusPro_Launcher.ini.backup (auto-created backup)
+├── NexusProIniConverter.log (operation log)
+└── NproLic/
+    └── nexusProLic.bin (license file)
+                </div>
+                
+                <h3>⚙️ Configuration Sections</h3>
+                
+                <div class="feature-box">
+                    <h4>🌐 [Connection] Section</h4>
+                    <div class="code">
+[Connection]
+IP=127.0.0.1          # Server IP address
+Port=10001             # Connection port
+                    </div>
+                </div>
+                
+                <div class="feature-box">
+                    <h4>🖼️ [ImageSlider] Section</h4>
+                    <div class="code">
+[ImageSlider]
+Image1=rf1.jpg         # First slider image
+Image2=rf2.jpg         # Second slider image
+Image3=rf3.jpg         # Third slider image
+                    </div>
+                </div>
+                
+                <div class="feature-box">
+                    <h4>🖥️ [ServerInfo] Section</h4>
+                    <div class="code">
+[ServerInfo]
+ServerName1=NexusPro Server 1
+ServerStatus1=Online
+ServerName1Enabled=true
+                    </div>
+                </div>
+                
+                <h3>📊 Logging System</h3>
+                
+                <div class="step">
+                    <h4>Log File Information</h4>
+                    <p><strong>Location:</strong> NexusProIniConverter.log (same directory as executable)</p>
+                    <p><strong>Format:</strong> [YYYY-MM-DD HH:MM:SS] [LEVEL] Message</p>
+                    <p><strong>Levels:</strong> INFO, WARN, ERROR</p>
+                </div>
+                
+                <div class="info">
+                    <strong>Logged Events:</strong> Application startup/shutdown, license validation, conversion success/failure, file operations, and error conditions.
+                </div>
+                
+                <h3>🔐 License Management</h3>
+                
+                <div class="warning">
+                    <strong>License Required:</strong> This application requires a valid NexusPro license file (nexusProLic.bin) in the NproLic folder to operate.
+                </div>
+                
+                <div class="step">
+                    <h4>License Validation Process</h4>
+                    <p>1. Application checks for NproLic folder</p>
+                    <p>2. Validates nexusProLic.bin file integrity</p>
+                    <p>3. Checks license expiration date</p>
+                    <p>4. Displays license status and expiration warnings</p>
+                </div>
+                
+                <h3>🛠️ Troubleshooting</h3>
+                
+                <div class="feature-box">
+                    <h4>Common Issues</h4>
+                    <ul>
+                        <li><strong>"License not found":</strong> Ensure nexusProLic.bin exists in NproLic folder</li>
+                        <li><strong>"INI file not found":</strong> Place NexusPro_Launcher.ini in same directory</li>
+                        <li><strong>"Conversion failed":</strong> Check INI file format and permissions</li>
+                        <li><strong>"License expired":</strong> Contact administrator for license renewal</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- FileTransferApp Section -->
+            <div id="filetransfer" class="section">
+                <h2>📤 FileTransferApp - Complete Guide</h2>
+                
+                <h3>📋 Overview</h3>
+                <p>FileTransferApp is a user-friendly SFTP client designed for secure file transfers. It features automatic zip compression, folder monitoring, and simplified transfer management.</p>
+                
+                <div class="feature-box">
+                    <h4>🌟 Key Features</h4>
+                    <ul>
+                        <li><strong>SFTP Protocol:</strong> Secure file transfer over SSH</li>
+                        <li><strong>Automatic Compression:</strong> Zip files before transfer</li>
+                        <li><strong>Folder Monitoring:</strong> Ready2Convert and Ready2Upload folders</li>
+                        <li><strong>Progress Tracking:</strong> Real-time transfer progress</li>
+                        <li><strong>User Settings:</strong> Save connection preferences</li>
+                        <li><strong>Error Handling:</strong> Comprehensive error reporting</li>
+                    </ul>
+                </div>
+                
+                <h3>🚀 Getting Started</h3>
+                
+                <div class="step">
+                    <h4>Step 1: Initial Setup</h4>
+                    <p>1. Run FileTransferApp.exe for the first time</p>
+                    <p>2. The application automatically creates required folders:</p>
+                    <div class="file-structure">
+FileTransferApp/
+├── FileTransferApp.exe
+├── Ready2Convert/     (place files here)
+├── Ready2Upload/      (zip files created here)
+└── UserSettings.xml   (saved preferences)
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <h4>Step 2: Configure Connection</h4>
+                    <p>1. <strong>Server Address:</strong> Enter SFTP server hostname/IP</p>
+                    <p>2. <strong>Port:</strong> SFTP port (default: 22)</p>
+                    <p>3. <strong>Username:</strong> Your SFTP account username</p>
+                    <p>4. <strong>Password:</strong> Your SFTP account password</p>
+                    <p>5. <strong>Remote Path:</strong> Destination folder on server</p>
+                </div>
+                
+                <h3>📁 Folder System</h3>
+                
+                <div class="feature-box">
+                    <h4>📂 Ready2Convert Folder</h4>
+                    <p><strong>Purpose:</strong> Place all files and folders you want to transfer here</p>
+                    <p><strong>Supports:</strong> Any file type, nested folders, multiple files</p>
+                    <p><strong>Process:</strong> Files are compressed into a single zip before transfer</p>
+                </div>
+                
+                <div class="feature-box">
+                    <h4>📦 Ready2Upload Folder</h4>
+                    <p><strong>Purpose:</strong> Contains zip files ready for transfer</p>
+                    <p><strong>Auto-Generated:</strong> Created by "Convert to Zip" function</p>
+                    <p><strong>Naming:</strong> transfer_YYYYMMDD_HHMMSS.zip format</p>
+                </div>
+                
+                <h3>🔄 Transfer Process</h3>
+                
+                <div class="step">
+                    <h4>Step 1: Prepare Files</h4>
+                    <p>1. Copy all files you want to transfer to the Ready2Convert folder</p>
+                    <p>2. Organize files in subfolders if needed</p>
+                    <p>3. Verify all required files are present</p>
+                </div>
+                
+                <div class="step">
+                    <h4>Step 2: Create Zip Archive</h4>
+                    <p>1. Click "Convert to Zip" button</p>
+                    <p>2. Wait for compression to complete</p>
+                    <p>3. Verify zip file appears in Ready2Upload folder</p>
+                    <p>4. Check the success message for file count confirmation</p>
+                </div>
+                
+                <div class="step">
+                    <h4>Step 3: Configure Transfer Settings</h4>
+                    <p>1. Enter SFTP server connection details</p>
+                    <p>2. Test connection if available</p>
+                    <p>3. Specify remote destination path</p>
+                    <p>4. Save settings for future use</p>
+                </div>
+                
+                <div class="step">
+                    <h4>Step 4: Start Transfer</h4>
+                    <p>1. Click "Start Transfer" button</p>
+                    <p>2. Monitor progress bar and status messages</p>
+                    <p>3. Wait for "Transfer completed successfully" message</p>
+                    <p>4. Verify files on remote server</p>
+                </div>
+                
+                <h3>⚙️ Settings Management</h3>
+                
+                <div class="feature-box">
+                    <h4>💾 Saved Settings</h4>
+                    <ul>
+                        <li><strong>Server Address:</strong> SFTP server hostname</li>
+                        <li><strong>Port Number:</strong> Connection port</li>
+                        <li><strong>Username:</strong> SFTP account username</li>
+                        <li><strong>Remote Path:</strong> Default upload directory</li>
+                        <li><strong>Connection Timeout:</strong> Transfer timeout settings</li>
+                    </ul>
+                </div>
+                
+                <div class="info">
+                    <strong>Security Note:</strong> Passwords are not saved for security reasons. You must enter your password each time you use the application.
+                </div>
+                
+                <h3>📊 Progress Monitoring</h3>
+                
+                <div class="feature-box">
+                    <h4>📈 Transfer Information</h4>
+                    <ul>
+                        <li><strong>Progress Bar:</strong> Visual transfer progress (0-100%)</li>
+                        <li><strong>Status Messages:</strong> Current operation status</li>
+                        <li><strong>File Information:</strong> Current file being transferred</li>
+                        <li><strong>Speed Indicator:</strong> Transfer speed display</li>
+                        <li><strong>Time Remaining:</strong> Estimated completion time</li>
+                    </ul>
+                </div>
+                
+                <h3>🛠️ Troubleshooting</h3>
+                
+                <div class="feature-box">
+                    <h4>Common Issues</h4>
+                    <ul>
+                        <li><strong>"Connection failed":</strong> Check server address, port, and credentials</li>
+                        <li><strong>"Authentication failed":</strong> Verify username and password</li>
+                        <li><strong>"No files to convert":</strong> Add files to Ready2Convert folder</li>
+                        <li><strong>"Transfer timeout":</strong> Check network connection and server status</li>
+                        <li><strong>"Permission denied":</strong> Verify remote path permissions</li>
+                    </ul>
+                </div>
+                
+                <div class="warning">
+                    <strong>Network Requirements:</strong> Ensure your firewall allows SFTP connections on the specified port (default: 22).
+                </div>
+            </div>
+            
+            <!-- FileTransferServer Section -->
+            <div id="fileserver" class="section">
+                <h2>🖥️ FileTransferServer - Complete Guide</h2>
+                
+                <h3>📋 Overview</h3>
+                <p>FileTransferServer is a comprehensive SFTP/HTTP server application that receives files from clients. It features advanced configuration options, security settings, and comprehensive logging.</p>
+                
+                <div class="feature-box">
+                    <h4>🌟 Key Features</h4>
+                    <ul>
+                        <li><strong>Dual Protocol Support:</strong> SFTP and HTTP file reception</li>
+                        <li><strong>Authentication System:</strong> User accounts and anonymous access</li>
+                        <li><strong>Automatic Organization:</strong> Date-based folder creation</li>
+                        <li><strong>Connection Management:</strong> Concurrent connection limits</li>
+                        <li><strong>Comprehensive Logging:</strong> Detailed activity logs</li>
+                        <li><strong>Security Controls:</strong> File size limits and access controls</li>
+                    </ul>
+                </div>
+                
+                <h3>🚀 Getting Started</h3>
+                
+                <div class="step">
+                    <h4>Step 1: Initial Configuration</h4>
+                    <p>1. Run FileTransferServer.exe as Administrator (recommended)</p>
+                    <p>2. Configure basic server settings in the interface</p>
+                    <p>3. Set up receive directories and security options</p>
+                    <p>4. Save settings and start the server</p>
+                </div>
+                
+                <div class="step">
+                    <h4>Step 2: Directory Setup</h4>
+                    <p>The server automatically creates required directories:</p>
+                    <div class="file-structure">
+FileTransferServer/
+├── FileTransferServer.exe
+├── Received/              (default receive directory)
+│   ├── 2024-01-15/       (date-based folders)
+│   └── 2024-01-16/
+├── Logs/                  (server logs)
+│   ├── server_2024-01-15.log
+│   └── server_2024-01-16.log
+└── ServerSettings.xml     (configuration)
+                    </div>
+                </div>
+                
+                <h3>⚙️ Server Configuration</h3>
+                
+                <div class="feature-box">
+                    <h4>🌐 Network Settings</h4>
+                    <ul>
+                        <li><strong>Bind Address:</strong> IP address to listen on (0.0.0.0 for all interfaces)</li>
+                        <li><strong>SFTP Port:</strong> Port for SFTP connections (default: 22)</li>
+                        <li><strong>HTTP Port:</strong> Port for HTTP uploads (default: 8080)</li>
+                        <li><strong>Max Connections:</strong> Concurrent connection limit</li>
+                        <li><strong>Connection Timeout:</strong> Idle connection timeout</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-box">
+                    <h4>📁 File Management</h4>
+                    <ul>
+                        <li><strong>Receive Directory:</strong> Base folder for incoming files</li>
+                        <li><strong>Create Date Folders:</strong> Organize files by date</li>
+                        <li><strong>Overwrite Existing:</strong> Allow file overwriting</li>
+                        <li><strong>Max File Size:</strong> Maximum allowed file size (MB)</li>
+                        <li><strong>Buffer Size:</strong> Transfer buffer size for performance</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-box">
+                    <h4>🔐 Security Settings</h4>
+                    <ul>
+                        <li><strong>Require Authentication:</strong> Force user login</li>
+                        <li><strong>Username/Password:</strong> Server account credentials</li>
+                        <li><strong>Allow Anonymous:</strong> Permit anonymous uploads</li>
+                        <li><strong>Access Controls:</strong> IP-based restrictions (if configured)</li>
+                    </ul>
+                </div>
+                
+                <h3>📊 Logging System</h3>
+                
+                <div class="feature-box">
+                    <h4>📝 Log Configuration</h4>
+                    <ul>
+                        <li><strong>Enable Logging:</strong> Turn logging on/off</li>
+                        <li><strong>Log Directory:</strong> Location for log files</li>
+                        <li><strong>Max Log Files:</strong> Number of log files to retain</li>
+                        <li><strong>Log Rotation:</strong> Automatic daily log rotation</li>
+                    </ul>
+                </div>
+                
+                <div class="step">
+                    <h4>Log Information</h4>
+                    <p><strong>File Format:</strong> server_YYYY-MM-DD.log</p>
+                    <p><strong>Content:</strong> Connection events, file transfers, errors, authentication attempts</p>
+                    <p><strong>Rotation:</strong> New log file created daily</p>
+                </div>
+                
+                <h3>🔄 Server Operations</h3>
+                
+                <div class="step">
+                    <h4>Starting the Server</h4>
+                    <p>1. Configure all required settings</p>
+                    <p>2. Click "Start Server" button</p>
+                    <p>3. Verify "Server Status: Running" message</p>
+                    <p>4. Check that ports are listening (use netstat if needed)</p>
+                </div>
+                
+                <div class="step">
+                    <h4>Monitoring Connections</h4>
+                    <p>1. Watch the connection log in real-time</p>
+                    <p>2. Monitor active connection count</p>
+                    <p>3. Check received files in the designated directory</p>
+                    <p>4. Review log files for detailed activity</p>
+                </div>
+                
+                <div class="step">
+                    <h4>Stopping the Server</h4>
+                    <p>1. Click "Stop Server" button</p>
+                    <p>2. Wait for all active transfers to complete</p>
+                    <p>3. Verify "Server Status: Stopped" message</p>
+                    <p>4. Save any configuration changes</p>
+                </div>
+                
+                <h3>🔧 Advanced Configuration</h3>
+                
+                <div class="feature-box">
+                    <h4>⚡ Performance Tuning</h4>
+                    <ul>
+                        <li><strong>Buffer Size:</strong> Increase for better throughput (8192-65536 bytes)</li>
+                        <li><strong>Max Connections:</strong> Adjust based on server capacity</li>
+                        <li><strong>Connection Timeout:</strong> Balance between resource usage and user experience</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-box">
+                    <h4>🛡️ Security Hardening</h4>
+                    <ul>
+                        <li><strong>Strong Passwords:</strong> Use complex authentication credentials</li>
+                        <li><strong>File Size Limits:</strong> Prevent disk space exhaustion</li>
+                        <li><strong>Regular Monitoring:</strong> Review logs for suspicious activity</li>
+                        <li><strong>Firewall Rules:</strong> Restrict access to trusted IP ranges</li>
+                    </ul>
+                </div>
+                
+                <h3>🛠️ Troubleshooting</h3>
+                
+                <div class="feature-box">
+                    <h4>Common Issues</h4>
+                    <ul>
+                        <li><strong>"Port already in use":</strong> Change port or stop conflicting service</li>
+                        <li><strong>"Permission denied":</strong> Run as Administrator or check folder permissions</li>
+                        <li><strong>"Cannot bind to address":</strong> Verify IP address and network configuration</li>
+                        <li><strong>"Connection refused":</strong> Check firewall settings and port accessibility</li>
+                        <li><strong>"Disk space full":</strong> Monitor and clean receive directory regularly</li>
+                    </ul>
+                </div>
+                
+                <div class="warning">
+                    <strong>Firewall Configuration:</strong> Ensure Windows Firewall allows the application and configured ports. You may need to create specific firewall rules for SFTP and HTTP ports.
+                </div>
+                
+                <div class="info">
+                    <strong>Network Access:</strong> For external access, configure your router to forward the configured ports to the server machine's local IP address.
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2024 NexusPro Launcher Suite | Complete User Guide</p>
+            <p>For technical support and updates, please contact your system administrator.</p>
+        </div>
+    </div>
+    
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('.nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            });
+        });
+        
+        // Add active class to current section
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('.section');
+            const navLinks = document.querySelectorAll('.nav a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
